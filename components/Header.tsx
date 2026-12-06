@@ -1,9 +1,9 @@
-import React from 'react'
-
 const Header = () => {
   return (
-    <div>ini Header</div>
-  )
-}
+    <nav className="h-20 bg-white text-black border border-red-500">
+      <div>Header</div>
+    </nav>
+  );
+};
 
-export default Header
+export default Header;
